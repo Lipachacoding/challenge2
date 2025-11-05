@@ -1,0 +1,166 @@
+body{
+    background-color: aliceblue;
+}
+
+/* navigation styling */
+
+nav{
+    box-shadow: 3px 1px grey;
+    border-radius: 8px;
+    background-color: grey;
+    width: 100%;
+    margin: 0px;     
+    padding: 1px 0px;
+    z-index: 800;
+    display: flex;
+    position:fixed;
+}
+
+nav ul{
+    box-shadow: 0px;
+    border-radius: 8px;
+    margin: 5px;
+    margin-left: 200px;
+    padding: 2px;
+    display: flex;
+    list-style: none;
+    
+}
+
+nav li{
+    margin: 0;
+}
+
+nav a{
+    font-size: large;
+    font-family: Arial, Helvetica, sans-serif;
+    color: aliceblue;
+    margin: 1px;
+    padding: 3rem;   
+}
+
+nav a:hover{
+    color: rgb(247, 184, 75);
+ 
+}
+
+
+/* main section*/
+
+header{
+    display:flex;
+    width:100%;
+    margin-top:1px;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    box-shadow: 2px 4px;
+    height: 200px;
+    background-image: url(images2/barcelonacity.webp);
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+header h1{
+    color:aliceblue;
+    font-size: 3rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button a{
+    text-decoration: none;
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif ;
+    color:black;
+}
+
+/* main styling */
+
+.main-content{
+    margin-top: 1rem;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    
+
+    
+}
+
+.main-content h2{
+    font-size: large;
+    font-family: Arial, Helvetica, sans-serif;
+    
+
+}
+
+.city-content{
+    height: auto;
+    width: 50%;
+    font-size: medium;
+    font-family:'Times New Roman', Times, serif;    
+    border-radius: 8px;
+    box-sizing: border-box;
+    padding:1rem;
+    margin: 100px auto;
+    text-align: justify;
+    border: 3px solid blue;
+    display: inline-block;
+}
+
+.image-section{
+    height: auto;
+    width: 50%;
+    border-radius: 8px;
+    box-sizing: border-box;
+   
+    margin: 100px auto;  
+}
+
+.landmark-section{
+    height: auto;
+    width:70%;
+    font-size: medium;
+    font-family:'Times New Roman', Times, serif;    
+    border-radius: 8px;
+    box-sizing: border-box;
+    padding:2rem;
+    margin: 100px auto;
+    text-align: justify;
+    border: 3px solid blue;
+    display: inline-block;
+}
+
+.facts-section{
+    height: auto;
+    width: 70%;
+    font-size: medium;
+    font-family:'Times New Roman', Times, serif;    
+    border-radius: 8px;
+    box-sizing: border-box;
+    padding:2rem;
+    margin: 0;
+    text-align: justify;
+    border: 3px solid blue;
+    display: inline-block;
+}
+
+/* footer section*/
+
+footer{
+    font-size: small;
+    color: black;
+    margin-top: 2rem;
+}
+
+/* media section*/
+
+@media only screen and (max-width: 600px){
+   .main-content{
+    grid-template-columns: 1fr;
+   } 
+   body{
+    background-color: rgb(166, 186, 230);
+   }
+
+}
+
